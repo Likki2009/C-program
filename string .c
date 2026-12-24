@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include string
-int is palindrome(const char str[]){
+int is palindrome(constant char str[]){
 int left =0
 int right =(int)strien(str)-|:
 while(left right){
